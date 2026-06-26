@@ -16,6 +16,18 @@ Rather than relying solely on automated tools, this project emphasizes understan
 
 ---
 
+## 🎯 Assessment Target
+
+The assessment was performed against a locally deployed instance of **OWASP Juice Shop** running inside a Docker container.
+
+<p align="center">
+    <img src="screenshots/01_juice_shop_welcome_screen.png" width="90%">
+</p>
+
+The application served as the assessment target for manual reconnaissance, attack surface mapping, business logic analysis, and targeted OWASP ZAP vulnerability scanning.
+
+---
+
 # ❗ Problem Statement
 
 Organizations deploy web applications that process sensitive user information and business-critical operations. Misconfigurations, insecure coding practices, and insufficient input validation can introduce exploitable vulnerabilities that increase organizational risk.
@@ -158,6 +170,16 @@ This targeted assessment approach enabled focused testing of critical applicatio
 
 The assessment produced a complete set of technical documentation and supporting evidence.
 
+---
+
+## 📄 Professional Assessment Report
+
+<p align="center">
+    <img src="screenshots/06_html_report_overview.png" width="90%" alt="OWASP ZAP HTML Report">
+</p>
+
+The assessment concluded with a professionally generated OWASP ZAP HTML report supported by structured documentation, manual validation, executive risk analysis, and assessment evidence. Together, these deliverables demonstrate a complete web application security assessment workflow rather than a scanner-only evaluation.
+
 ### Documentation
 
 * Professional Penetration Test Report
@@ -267,6 +289,16 @@ This phase allowed the application's attack surface to be understood before auto
 
 ---
 
+### 🔍 Manual Exploration
+
+<p align="center">
+    <img src="screenshots/02_product_added_to_basket.png" width="85%">
+</p>
+
+Before launching automated scans, the application was manually explored to understand its functionality, identify accessible endpoints, and improve attack surface coverage. This included browsing products, interacting with the shopping basket, and observing application workflows.
+
+---
+
 ### Phase 3 — Attack Surface Enumeration
 
 Using traffic generated during manual interaction, OWASP ZAP identified accessible application resources including:
@@ -298,6 +330,14 @@ Endpoints assessed:
 
 This approach enabled focused testing while producing endpoint-specific reports for later analysis.
 
+### 📡 OWASP ZAP Active Scan
+
+<p align="center">
+    <img src="evidence/01_active_scan_progress.png" width="90%" alt="OWASP ZAP Active Scan Progress">
+</p>
+
+After manual reconnaissance and endpoint discovery, targeted Active Scans were executed against selected REST API endpoints. This approach focused testing on critical application functionality while generating detailed vulnerability reports for further analysis.
+
 ---
 
 ### Phase 5 — Evidence Collection & Reporting
@@ -312,6 +352,18 @@ Assessment outputs included:
 - Penetration Test Report
 
 All evidence was organized into a structured repository suitable for portfolio presentation.
+
+---
+
+---
+
+## 🧠 Business Logic Assessment
+
+<p align="center">
+    <img src="screenshots/03_product_review_interaction.png" width="85%" alt="Business Logic Assessment">
+</p>
+
+Although OWASP ZAP excels at identifying technical vulnerabilities, business logic testing requires manual interaction with application workflows. During the assessment, product interaction, shopping basket functionality, product reviews, and user navigation were manually explored to understand expected application behaviour and complement the automated vulnerability assessment.
 
 ---
 
@@ -394,6 +446,14 @@ This structured approach ensures that automated scan results are interpreted wit
 | **VULN-012** | Technology Fingerprinting             | Informational      | ✅ Confirmed                  |
 
 > **Traceability:** Every vulnerability identifier is referenced consistently throughout the project documentation, including the Penetration Test Report, Manual Findings, Automated Findings, Risk Register, and Manual Validation Report.
+
+### 🚨 High-Risk Findings
+
+<p align="center">
+    <img src="screenshots/04_high_risk_alerts.png" width="90%" alt="OWASP ZAP High-Risk Alerts">
+</p>
+
+The targeted assessment identified multiple security observations across the tested endpoints. Findings were reviewed, categorized by severity, assigned unique VULN identifiers, and documented within the consolidated findings, manual validation report, and executive risk register.
 
 ---
 
