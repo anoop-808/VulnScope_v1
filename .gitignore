@@ -1,0 +1,32 @@
+# ==========================
+# OWASP ZAP Temporary Files
+# ==========================
+
+*.lck
+*.tmp
+*.backup
+*.log
+
+# ==========================
+# Python Cache
+# ==========================
+
+__pycache__/
+*.pyc
+*.pyo
+
+# ==========================
+# Editor Files
+# ==========================
+
+*~
+*.swp
+*.swo
+
+# ==========================
+# Operating System Files
+# ==========================
+
+.DS_Store
+Thumbs.db
+zap_session/zap-session.session.data
